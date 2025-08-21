@@ -1,0 +1,167 @@
+@font-face {
+  font-family: "Quicksand";
+  src: url(../src/fonts/Quicksand.woff2);
+}
+@font-face {
+  font-family: "Rouge Script";
+  src: url(../src/fonts/RougeScript.woff2);
+}
+
+body {
+  background-image: url(../src/images/bg.jpg);
+  background-size: 50%;
+  background-position: center;
+  background-color: #8fe9ff31;
+  background-blend-mode: overlay;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Quicksand";
+  font-weight: 500;
+  font-size: 1rem;
+  transition: ease 0.15s;
+}
+
+h1 {
+  padding: 48px 12px;
+  font-family: "Rouge Script";
+  font-size: 4.5rem;
+  text-align: center;
+  font-weight: 700;
+}
+
+h1 span {
+  color: #246cda;
+  font-family: "Rouge Script";
+  font-size: 4.5rem;
+  font-weight: 700;
+}
+
+.container {
+  min-height: 100vh;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 12px;
+}
+
+.input-wrap {
+  margin: 0 auto;
+  max-width: 550px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+textarea,
+input {
+  padding: 0.75rem 1.125rem;
+  border-radius: 0.5rem;
+  border: 1px solid #2223;
+  outline: none;
+}
+
+textarea:focus,
+input:focus {
+  border-color: #246cda;
+}
+
+.input-wrap textarea,
+.input-wrap input {
+  width: 100%;
+  background: #fff9;
+}
+
+.input-wrap textarea {
+  margin: 1rem 0;
+  height: 150px;
+  resize: none;
+}
+
+.input-wrap button {
+  padding: 0.75rem 2.75rem;
+  border: 1px solid #246cda66;
+  border-radius: 0.5rem;
+  color: #246cda;
+  font-weight: 700;
+  background-color: #edf4ff;
+  cursor: pointer;
+}
+
+.input-wrap button:hover {
+  color: #fff;
+  background-color: #246cda;
+  border-color: #246cda;
+}
+
+.input-wrap button:active {
+  background-color: #124fac;
+  border-color: #143a74;
+  color: #fff;
+}
+
+.cards-wrap {
+  margin: 2rem 0;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(3, 1fr);
+  @media screen and (max-width: 768px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  @media screen and (max-width: 450px) {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border-radius: 0.5rem;
+  background-color: #fffb;
+  padding: 1.5rem 1.125rem;
+}
+
+.card h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.card p {
+  flex-grow: 1;
+  line-height: 1.5rem;
+  color: #454;
+}
+.card small {
+  margin-top: 1rem;
+  display: block;
+  text-align: right;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+.card .actions {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+}
+.actions .delete {
+  cursor: pointer;
+  scale: 0;
+  width: 1.5rem;
+  height: 1.5rem;
+  background-color: transparent;
+  border: none;
+}
+.actions .delete img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+}
+
+.card:hover {
+  box-shadow: 5px 4px 10px 1px #1250ac2d;
+}
+.card:hover .actions .delete {
+  scale: 1;
+}

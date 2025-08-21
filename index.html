@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Notes</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+</head>
+
+<body>
+    <main class="container">
+        <div>
+            <h1>Simple <span>Notes</span></h1>
+            <div class="input-wrap">
+                <input type="text" placeholder="Title" id="title-input">
+                <textarea name="note-input" id="note-input" placeholder="Type your note"></textarea>
+                <div>
+                    <button id="create-btn">Create</button>
+                </div>
+            </div>
+        </div>
+        <div class="cards-wrap" id="cards-wrap">
+            <div class="card">
+                <div class="actions">
+                    <button class="delete" title="delete note"><img src="src/images/delete.png" alt=""></button>
+                </div>
+                <h3>New Note</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Cum, quaerat commodi! Molestias cumque iure
+                    quisquam tempore. Iste dicta itaque cumque porro enim. Autem illo rem rerum veniam earum, odit
+                    molestiae.</p>
+                <small>8:35 PM 31/01/2025</small>
+            </div>
+        </div>
+    </main>
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>
